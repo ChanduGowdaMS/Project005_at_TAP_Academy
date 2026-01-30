@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Registration page</title>
+</head>
+<body>
+    <h1>Course Registration page</h1>
+    <form action="">
+        <fieldset>
+            <legend>Personal details</legend>
+            <table>
+            <tr>
+                <td><label for="fname">FName :</label></td>
+                <td><input type="text" id="fname" name="fname" placeholder="Ex: chandu" required></td>
+            </tr>
+            <tr>
+                <td><label for="lname">LName :</label></td>
+                <td><input type="text" id="lname" name="lname" placeholder="Ex: MS" required></td>
+            </tr>
+            <tr>
+                <td><label for="MNum">Moblie Number:</label></td>
+                <td><input type="tel" id="MNum" name="MNum" placeholder="Ex: 9900009900" required></td>
+            </tr>
+            <tr>
+                <td><label for="email">Email:</label></td>
+                <td><input type="email" id="email" name="email" placeholder="exmple@gamil.com" required></td>
+            </tr>
+            <tr>
+                <td><label for="password">Password:</label></td>
+                <td><input type="password" id="password" name="password"></td>
+            </tr>
+            <tr>
+                <td><label for="cpassword">Confirm Password:</label></td>
+                <td><input type="password" id="cpassword" name="cpassword"></td>
+            </tr>
+            <tr>
+                <td><label for="dob">DOB :</label></td>
+                <td><input type="date" id="dob" name="dob" required><br></td>
+            </tr>
+            <tr>
+                <td><label for="age">Age:</label></td>
+                <td><input type="number" id="age" name="age" required></td>
+            </tr>
+            <tr>
+                <td><label for="gender">Gender:</label></td>
+                <td> <input type="radio" value="male" name="gender" id="male">
+        <label for="male">Male</label>
+        <input type="radio" value="female" name="gender" id="female">
+        <label for="female">Female</label>
+        <input type="radio" value="others" name="gender" id="other">
+        <label for="other">Others</label></td>
+            </tr>
+            <tr>
+                <td><label for="country">Country:</label></td>
+                <td><select name="country" id="country">
+                    <option value="india" selected>India</option>
+                    <option value="USA">USA</option>
+                    <option value="china">China</option>
+                </select></td>
+            </tr>
+            <tr>
+                <td><label for="">Upload Picture:</label></td>
+                <td><input type="file"></td>
+            </tr>
+            <tr>
+                <td><input type="reset"></td>
+            </tr>
+        </table>
+
+        </fieldset>
+        <fieldset>
+            <legend>Course Details</legend>
+            <label for="courses">Select courses:</label>
+            <select name="courses" id="courses">
+                <option value="Python Full Stack">Python Full Stack</option>
+                <option value="Java Full Stack">Java Full Stack</option>
+                <option value="mearn Stack">mearn Stack</option>
+                <option value="Data Science">Data Science</option>
+                <option value="DevOps">DevOps</option>
+            </select>
+            <br>
+            <label for="mode">Delivery Mode:</label>
+            <input type="radio" id="online" name="mode" value="online">
+            <label for="online">online</label>
+            <input type="radio" id="offline" name="mode" value="offline">
+            <label for="offline">offline</label>
+            <br>
+            <label for="CodeLevel">Choose your present Coding Knowledge level:</label><br>
+            <input type="range" id="CodeLevel" name="CodeLevel"><br>
+            <label for="comment">Comments:</label><br>
+            <textarea name="comment" id="comment" rows="4" cols="20" maxlength="200"></textarea>
+        </fieldset>
+        <input type="submit">
+     
+    </form>
+</body>
+</html>
+
